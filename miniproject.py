@@ -46,6 +46,9 @@ std_dev = np.std(students, axis=0)
 subject_averages = np.mean(students, axis=0)
 above50=subject_averages>50
 
+# second highest average
+second_highest=sorted[1]
+
 print("STUDENT PERFORMANCE REPORT")
 print("-"*35)
 
@@ -90,4 +93,10 @@ for i in range(len(subjects)):
     print("sorted average marks:", sorted)
     print("standard deviation of each subject:", std_dev)
     print("subject averages above 50:", above50)
+    print("second highest average:", second_highest)
+
+# generate random marks for 100 students
+rng=np.random.default_rng(seed=42)
+marks=rng.integers(0,101,size=(100,3))  
+print("students marks:",marks)  
 
