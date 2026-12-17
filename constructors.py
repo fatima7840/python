@@ -196,6 +196,30 @@ class bankaccount:
 account1=bankaccount("101", "amit", 10000)
 account2=bankaccount("102", "aman")
 account1.show_balance()
-account2.show_balance()           
+account2.show_balance() 
+
+# circle
+class circle:
+    pi=3.14159
+    def __init__(self, radius):
+        if radius<=0:
+            raise ValueError("radius must be positive")
+        self.radius=radius
+        
+    def calculate_area(self):
+        return circle.pi*self.radius**2
+    
+    def calculate_circumference(self):
+        return 2*circle.pi*self.radius 
+    
+    def display(self): 
+        print("radius:", self.radius)
+        print("area:", self.calculate_area())
+        print("circumference:", self.calculate_circumference())
+        
+circle1=circle(9)
+circle1.display()          
+             
+                    
                                                        
                                         
