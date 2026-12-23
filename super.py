@@ -349,7 +349,32 @@ circle1.show_catergory()
 print("circle area:", circle1.calculate_area(7))
 
 rectangle1.show_catergory()
-print("rectangle area:", rectangle1.calculate_area(10, 5))  
+print("rectangle area:", rectangle1.calculate_area(10, 5)) 
+
+# multilevel inheritance
+
+class person:
+    def __init__(self, name):
+        self.name=name
+        
+class employee(person):
+    def __init__(self, name, employee_id):
+        super().__init__(name)
+        self.employee_id=employee_id
+        
+class manager(employee):
+    def __init__(self, name, employee_id, department):
+        super().__init__(name, employee_id)
+        self.department=department 
+    
+    def display(self):
+        print("name:", self.name)
+        print("employee id:", self.employee_id)
+        print("department:", self.department)
+        
+manager1=manager("aman", 101, "It")
+manager1.display()    
+
 
             
 
